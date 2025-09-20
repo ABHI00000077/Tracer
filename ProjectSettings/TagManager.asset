@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - rocket
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: background
+    uniqueID: 2303666863
+    locked: 0
+  - name: alphabet
+    uniqueID: 1483713857
+    locked: 0
+  - name: stroke
+    uniqueID: 2994347575
+    locked: 0
+  - name: rocket
+    uniqueID: 2902482453
+    locked: 0
+  - name: UI
+    uniqueID: 759630569
+    locked: 0
+  m_RenderingLayers:
+  - Default
